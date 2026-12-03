@@ -1,4 +1,4 @@
-# Meeting 3: Predicting Continuous Values with Linear Regression and Interactive Sliders
+# 3: Predicting Continuous Values with Linear Regression and Interactive Sliders
 
 ## Overview
 In this session, you will explore how a line of best fit minimizes error using interactive sliders, then train a Linear Regression model to predict numerical outcomes.
