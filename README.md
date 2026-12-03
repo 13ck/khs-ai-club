@@ -31,14 +31,14 @@ Meetings run 35 to 40 minutes every other week. Each notebook starts with workin
 
 | # | Folder | Topic | Tools |
 | :-: | :--- | :--- | :--- |
-| **01** | [`01-data`](./01-data) | Loading CSV datasets, inspecting tables, and filtering rows | `pandas` |
-| **02** | [`02-visualization`](./02-visualization) | Plotting trends, distributions, and correlations before modeling | `matplotlib`, `seaborn` |
-| **03** | [`03-regression`](./03-regression) | Predicting continuous values with Linear Regression and interactive sliders | `LinearRegression`, `ipywidgets` |
-| **04** | [`04-trees`](./04-trees) | Training Decision Tree classifiers and plotting decision rules | `DecisionTreeClassifier`, `plot_tree` |
-| **05** | [`05-validation`](./05-validation) | Train/test splits, diagnosing overfitting, and evaluating accuracy | `train_test_split`, `accuracy_score` |
-| **06** | [`06-clustering`](./06-clustering) | Discovering groups in unlabeled datasets using K-Means | `KMeans` |
-| **07** | [`07-nlp`](./07-nlp) | Converting text into word-frequency matrices to classify messages | `CountVectorizer`, `MultinomialNB` |
-| **08** | [`08-capstone`](./08-capstone) | Conducting a self-paced exploratory study on feature ablation, model sensitivity, and performance limits | `RandomForestClassifier`, `permutation_importance`, `matplotlib` |
+| **01** | [`01-data`](./2026-2027%20Curriculum/01-data) | Loading CSV datasets, inspecting tables, and filtering rows | `pandas` |
+| **02** | [`02-visualization`](./2026-2027%20Curriculum/02-visualization) | Plotting trends, distributions, and correlations before modeling | `matplotlib`, `seaborn` |
+| **03** | [`03-regression`](./2026-2027%20Curriculum/03-regression) | Predicting continuous values with Linear Regression and interactive sliders | `LinearRegression`, `ipywidgets` |
+| **04** | [`04-trees`](./2026-2027%20Curriculum/04-trees) | Training Decision Tree classifiers and plotting decision rules | `DecisionTreeClassifier`, `plot_tree` |
+| **05** | [`05-validation`](./2026-2027%20Curriculum/05-validation) | Train/test splits, diagnosing overfitting, and evaluating accuracy | `train_test_split`, `accuracy_score` |
+| **06** | [`06-clustering`](./2026-2027%20Curriculum/06-clustering) | Discovering groups in unlabeled datasets using K-Means | `KMeans` |
+| **07** | [`07-nlp`](./2026-2027%20Curriculum/07-nlp) | Converting text into word-frequency matrices to classify messages | `CountVectorizer`, `MultinomialNB` |
+| **08** | [`08-capstone`](./2026-2027%20Curriculum/08-capstone) | Conducting a self-paced exploratory study on feature ablation, model sensitivity, and performance limits | `RandomForestClassifier`, `permutation_importance`, `matplotlib` |
 
 > **Tip:** Feel free to run experiments and labs in local environments on your own personal devices if you have them available.
 
