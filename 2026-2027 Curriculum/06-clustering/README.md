@@ -1,4 +1,4 @@
-# Meeting 6: Discovering Groups in Unlabeled Datasets Using K-Means
+# 6: Discovering Groups in Unlabeled Datasets Using K-Means
 
 ## Overview
 In this session, you will explore unsupervised learning by grouping unlabeled data points into clusters and visualizing how cluster centroids shift during training.
