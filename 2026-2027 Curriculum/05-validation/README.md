@@ -1,4 +1,4 @@
-# Meeting 5: Train/Test Splits, Diagnosing Overfitting, and Evaluating Accuracy
+# 5: Train/Test Splits, Diagnosing Overfitting, and Evaluating Accuracy
 
 ## Overview
 In this session, you will learn how an unconstrained model can memorize training data yet fail on unseen examples, then use train/test splits to measure real-world accuracy.
