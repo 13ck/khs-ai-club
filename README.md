@@ -46,7 +46,7 @@ Meetings run 35 to 40 minutes every other week. Each notebook starts with workin
 
 ## Repository Structure
 
-- **`.devcontainer/devcontainer.json`**: Defines the cloud development container, sets a 2-core Python 3.11 runtime, and installs the VS Code Python and Jupyter extensions automatically.
+- **`.devcontainer/devcontainer.json`**: Defines the cloud development container, sets a 2-core Python 3.13 runtime, and installs the VS Code Python and Jupyter extensions automatically.
 - **`requirements.txt`**: Specifies the Python packages installed on container creation (`numpy`, `pandas`, `matplotlib`, `seaborn`, `scikit-learn`, and `ipywidgets`).
 - **`##-topic`**: Lesson directories holding starter notebooks (`lesson.ipynb`), answer keys (`solutions.ipynb`), and local CSV datasets.
 
