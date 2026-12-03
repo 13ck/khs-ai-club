@@ -1,4 +1,4 @@
-# Workshop 1: Loading CSV Datasets, Inspecting Tables, and Filtering Rows
+# 1: Loading CSV Datasets, Inspecting Tables, and Filtering Rows
 
 ## Overview
 In this lesson, you will learn how to load tabular datasets into Python, inspect rows and columns, and filter records based on conditions. No coding experience needed.
