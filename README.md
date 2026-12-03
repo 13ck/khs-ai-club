@@ -12,7 +12,7 @@ Notebooks, datasets, and environment configurations for the Katy High School Art
 ### Running a Meeting Notebook
 1. Click the **Open in GitHub Codespaces** badge above (or click **Code → Codespaces → Create codespace on main**).
 2. Open today's meeting folder in the left sidebar and click `lesson.ipynb`.
-3. If prompted to select a kernel in the top right, choose **Python 3.11**.
+3. If prompted to select a kernel in the top right, choose **Python 3.13**.
 
 ### Saving Your Work Before You Leave
 Codespaces are temporary, so for members to stay well within free monthly storage limits between meetings:
